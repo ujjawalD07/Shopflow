@@ -25,6 +25,10 @@ build/
 idea.txt
 *.local.md
 scratch/
+scripts/
+infrastructure/helm/
+infrastructure/kubernetes/
+infrastructure/terraform/
 
 # Logs & runtime
 logs/
